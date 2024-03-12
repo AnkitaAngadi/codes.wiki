@@ -631,7 +631,19 @@ scanf("%d",&a[i][j]);
 
 } }
 
-void display_array(int a[30][40],int N,int M) { int i,j; printf("the marks sheet is\n"); for(i=0;i<N;i++) { for(j=0;j<M;j++) { printf("%d ",a[i][j]); } printf("\n"); } }
+void display_array(int a[30][40],int N,int M)
+{ 
+  int i,j; 
+  printf("the marks sheet is\n"); 
+  for(i=0;i<N;i++)
+ {
+    for(j=0;j<M;j++)
+ { 
+   printf("%d ",a[i][j]);
+ }
+ printf("\n");
+ }
+ }
 
 void avg_array(int a[30][40],int N,int M)
 
@@ -1006,9 +1018,41 @@ float avg;
 
 18.Read the student details using singly linked list
 
-#include<stdio.h> #define NULL 0 struct student { char name[30]; int rno; float ht; struct student *link; }; main() { struct student *head,*start,*ptr;
-
-head=NULL; int ch,pos,count,r,h; char n[30]; struct student* insert_at_front(struct student*,struct student ); struct student insert_at_end(struct student*,struct student ); struct student delete_at_front(struct student*); struct student* delete_at_end(struct student*); void display_SLL(struct student*); int count_node(struct student head); struct student insert_at_pos(struct student head, struct student ptr,int pos); struct student delete_at_pos(struct student,int pos); struct student* search_roll_no(struct student* head); struct student* search_height(struct student* head); struct student* search_name(struct student* head); struct student* insert_after_node(struct student *); do { printf("1--INSERT A NODE AT FRONT\n"); printf("2--INSERT A NODE AT END\n"); printf("3--DELETE A NODE AT FRONT\n"); printf("4--DELETE A NODE AT END\n"); printf("5--DISPLAY LINKED LIST\n"); printf("6--COUNT THE NODES\n"); printf("7--INSERT A NODE AT POSITION\n"); printf("8--delete at a position\n"); printf("9--search the given roll no\n"); printf("10--search the given height no\n"); printf("11--search the given name\n"); printf("12--INSERT A NODE AFTER A GIVEN NODE\N"); printf("13--EXIT\n");
+#include<stdio.h>
+ #define NULL 0 struct student { char name[30]; int rno; float ht; struct student *link; };
+ main()
+ {
+   struct student *head,*start,*ptr;
+   head=NULL; 
+  int ch,pos,count,r,h; 
+  char n[30]; 
+  struct student* insert_at_front(struct student*,struct student );
+  struct student insert_at_end(struct student*,struct student ); 
+  struct student delete_at_front(struct student*);
+  struct student* delete_at_end(struct student*); 
+  void display_SLL(struct student*); 
+  int count_node(struct student head); 
+  struct student insert_at_pos(struct student head, struct student ptr,int pos); 
+  struct student delete_at_pos(struct student,int pos); 
+  struct student* search_roll_no(struct student* head);
+  struct student* search_height(struct student* head); 
+ struct student* search_name(struct student* head); 
+struct student* insert_after_node(struct student *);
+ do
+ {
+   printf("1--INSERT A NODE AT FRONT\n");
+ printf("2--INSERT A NODE AT END\n");
+ printf("3--DELETE A NODE AT FRONT\n");
+ printf("4--DELETE A NODE AT END\n");
+ printf("5--DISPLAY LINKED LIST\n"); 
+printf("6--COUNT THE NODES\n");
+ printf("7--INSERT A NODE AT POSITION\n"); 
+printf("8--delete at a position\n"); 
+printf("9--search the given roll no\n");
+ printf("10--search the given height no\n"); 
+printf("11--search the given name\n"); 
+printf("12--INSERT A NODE AFTER A GIVEN NODE\N");
+ printf("13--EXIT\n");
 
 printf("enter your choice\n"); scanf("%d",&ch);
 
